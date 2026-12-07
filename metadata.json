@@ -1,0 +1,6 @@
+{
+  "name": "Antigravity",
+  "description": "Lightweight native Android ARM64 wrapper running Google Antigravity Linux server inside an embedded unrooted proot environment with Chrome Custom Tabs OAuth and SAF workspace access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

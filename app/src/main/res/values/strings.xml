@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Antigravity</string>
+
+    <!-- Boot & Onboarding -->
+    <string name="splash_init_linux">Initializing ARM64 Linux…</string>
+    <string name="splash_starting_engine">Starting Antigravity Engine…</string>
+    <string name="splash_engine_ready">Antigravity Engine Ready</string>
+    <string name="splash_continuing_setup">Preparing workspace setup…</string>
+    <string name="onboarding_subtitle">Local ARM64 workspace, powered by Google ID.</string>
+    <string name="onboarding_continue_google">Continue with Google</string>
+    <string name="onboarding_waiting_browser">Waiting for Google Sign-In…</string>
+    <string name="onboarding_select_workspace">Select Workspace Folder</string>
+    <string name="onboarding_continue_without_login">Continue without login</string>
+
+    <!-- Engine statuses -->
+    <string name="status_stopped">Stopped</string>
+    <string name="status_bootstrapping">Bootstrapping</string>
+    <string name="status_booting">Booting</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_error">Error</string>
+
+    <!-- Top bar & navigation -->
+    <string name="cd_workspace_picker">Select workspace folder</string>
+    <string name="cd_google_account">Manage Google account</string>
+    <string name="cd_engine_toggle">Toggle Antigravity engine</string>
+    <string name="cd_open_logs">Open engine terminal logs</string>
+    <string name="cd_send_prompt">Send prompt to Antigravity</string>
+    <string name="cd_stop_stream">Stop active response stream</string>
+    <string name="cd_copy_code">Copy code block</string>
+    <string name="cd_apply_diff">Apply file diff to workspace</string>
+    <string name="cd_expand_diff">Expand or collapse file diff</string>
+    <string name="cd_model_selector">Select Antigravity model</string>
+
+    <!-- Labels -->
+    <string name="label_no_workspace">Workspace</string>
+    <string name="label_terminal_logs">Engine Terminal Logs</string>
+    <string name="label_prompt_hint">Message Antigravity…</string>
+    <string name="label_start_engine">Start Engine</string>
+    <string name="label_stop_engine">Stop Engine</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">Antigravity Engine</string>
+    <string name="notif_channel_desc">Persistent status for the embedded ARM64 proot Linux server</string>
+    <string name="notif_title_running">Antigravity ARM64 Server</string>
+    <string name="notif_action_stop">Stop Engine</string>
+</resources>
